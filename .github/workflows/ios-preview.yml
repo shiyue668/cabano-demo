@@ -1,0 +1,19 @@
+name: iOS PR Preview
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: decisiontreesinc/cabano-action@v1
+        with:
+          api-key: ${{ secrets.CABANO_API_KEY }}
+          configuration: Release
