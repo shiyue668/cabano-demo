@@ -13,3 +13,5 @@ Minimal SwiftUI app for [Cabano](https://cabano.app/docs/cloud) iOS PR previews.
 - `.github/workflows/ios-preview.yml` — runs `decisiontreesinc/cabano-action@v1` on `ubuntu-latest`
 - `CabanoDemo.xcodeproj` — minimal Xcode project
 - `CabanoDemo/` — SwiftUI sources
+
+<!-- PR preview via Cabano cloud iOS simulator -->
